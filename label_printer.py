@@ -39,8 +39,8 @@ class Ui_Dialog(object):
 
     def on_button_clicked(self):
         import sys
-        #script_dir = os.path.dirname(sys.executable)
-        script_dir = os.path.dirname(os.path.abspath(__file__))
+        script_dir = os.path.dirname(sys.executable)
+        #script_dir = os.path.dirname(os.path.abspath(__file__))
         label_path = os.path.join(script_dir, "templates", "AssetLayout.lbx")
 
         url = self.lineEdit.text()
